@@ -1,0 +1,10 @@
+{
+  "name":"howe-daily-settlement-worker",
+  "main":"worker.js",
+  "compatibility_date":"2026-05-14",
+  "workers_dev":true,
+  "preview_urls":false,
+  "observability":{"enabled":false},
+  "d1_databases":[{"binding":"DB","database_name":"daily-settlement-ledger","database_id": "3b71a373-c277-46ec-8cae-0597223d7ab6"}],
+  "triggers":{"crons":["*/5 * * * *"]}
+}
